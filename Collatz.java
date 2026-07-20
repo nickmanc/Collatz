@@ -1,15 +1,17 @@
 import java.util.Scanner;
+import java.math.BigInteger;
+
 
 public class Collatz {
 	public static void main (String ... args) {
 		System.out.println ("Collatz calculator running, enter a number: ");
 		Scanner scanner = new Scanner(System.in);
-	        int number = scanner.nextInt();
+	        long number = scanner.nextLong();
         	System.out.println("You entered: " + number);
 	
 		System.out.print(number + " ");
-		int stepCounter = 0;
-		int highestNumberReached = number;
+		long stepCounter = 0;
+		long highestNumberReached = number;
 		while (number != 1) {
 			if (number%2 == 0 ) {
 				number = number / 2;
