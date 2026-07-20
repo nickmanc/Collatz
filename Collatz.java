@@ -6,6 +6,10 @@ public class Collatz {
 		System.out.println ("Collatz calculator running, enter a number: ");
 		Scanner scanner = new Scanner(System.in);
 	        long number = scanner.nextLong();
+		if (number < 1) {
+	            System.out.println("Please enter a positive whole number.");
+        	    return;
+	        }
         	System.out.println("You entered: " + number);
 	
 		System.out.print(number + " ");
